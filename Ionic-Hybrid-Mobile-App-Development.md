@@ -13,7 +13,7 @@
 
 pages จะถูกสร้างใน src/app/pages/ โดยอัตโนมัติ
 
-### 3. Routing & Navigation
+### 3.Routing & Navigation
 
 
 ### 4.Reactive Forms & Validations
